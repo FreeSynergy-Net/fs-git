@@ -8,4 +8,5 @@ These are the open items for this repo. Tick the line in the commit that does th
 - [ ] A run of the fill reader on `forms/git.fill.toml` (condition of the first land row).
 - [ ] The icon name `git`: check that the icon set has it; else choose another name before the first release.
 - [ ] Other version systems (svn, older ones) arrive as host kinds of the module; this program shows what the module serves and needs no change for them except texts.
-- [ ] The older triage (C4, ideas/TRIAGE-git-repositories-2026-12-28.md) said "no fs-git program"; the user's decision of 29.12. makes fs-git the versioning program and fs-repositories keeps the kinds and sources screens: that line must read as the decision of 29.12.
+- [ ] An older triage said "no fs-git program"; the user's decision of 29.12. makes fs-git the versioning program and fs-repositories keeps the kinds and sources screens: the triage text is corrected to the decision of 29.12.
+- [ ] The fill-reader run must show that the manager template shows NO action for a word the module does not serve (the fill names push, merge, tag and ancestor words today); and the word names are checked against the real sheet of the module when it exists.
