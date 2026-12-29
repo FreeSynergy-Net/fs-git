@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Versioning
+Comment=Repositories, branches, tags and history
+Comment[de]=Repositories, Zweige, Marken und Verlauf
+Exec=fs-git
+Icon=net.freesynergy.Git
+Categories=Development;

@@ -1,0 +1,6 @@
+git-title = Versionierung
+git-summary = Repositories, ihre Zweige und Marken und ihren Verlauf ansehen
+git-empty-why = Noch keine Repositories. Das Modul, das sie hält, liefert bisher keine, oder es ist keins eingetragen.
+git-help = Links ein Repository wählen; rechts erscheinen seine Zweige, Marken und der Verlauf. Dieser erste Schritt zeigt nur an; Push, Zusammenführen, Marken setzen und die Vorfahren-Frage kommen, wenn das Modul sie liefert.
+git-not-served = Dieser Teil ist noch nicht verfügbar
+git-never-sent = Nichts geht an einen Host, solange du es nicht selbst startest.

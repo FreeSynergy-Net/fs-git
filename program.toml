@@ -1,0 +1,16 @@
+format = "fs-program/1"
+
+[program]
+name = "git"
+version = "0.0.1"
+title = "git-title"
+icon = "git"
+
+[[module]]
+name = "git"
+requires = ">=0.1.0, <0.2.0"
+
+[[frontend]]
+name = "git"
+description = "forms/git.fill.toml"
+start = true

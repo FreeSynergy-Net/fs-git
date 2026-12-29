@@ -1,0 +1,36 @@
+# The git frontend: ONE frontend, a FILL of the manager template of fs-forms (the repositories as a list, the chosen one beside it with its refs and its log).
+# The program holds no code: the words are the words of the module `git` (fs-module-git) behind its host kinds (`fs-git-host-github`, `fs-git-host-local`); the
+# objects are the repository records, refs and commits of that module. Git comes first; other version systems (svn and older ones) come later as further
+# host kinds of the module, never as code here. The screens that register repositories and their kinds and sources belong to the program fs-repositories.
+# FIRST SLICE, READ ONLY: the list of repositories, the refs and the log. Push, merge (fast-forward), tag and the ancestor question are shown as words that
+# are not served yet (CHECKLIST); nothing here writes, and no word acts for a run or an AI seat: the module owns that floor.
+schema = 4
+kind = "fill"
+uses = "manager@>=1.0, <2.0"
+id = "git-manager"
+extends = "net.freesynergy.Git"
+
+[param]
+title = "git-title"
+contract = "git@>=0.1.0, <0.2.0"
+type = "Repository"
+list-block = "grid"
+detail-block = "detail-page"
+empty-text = "git-empty-why"
+help-topic = "git-help"
+read-command = "git.log"
+refs-command = "git.refs"
+push-command = "git.push"
+merge-command = "git.merge-ff"
+tag-command = "git.tag"
+ancestor-command = "git.ancestor"
+
+# Sample data for pictures and development (--sample-data), never real repositories and never written out: the fixed set `git.sample` of the module.
+[sample]
+anchor = { month = "2026-12", zone = "Europe/Berlin" }
+
+[[sample.set]]
+source = 1
+form = "rows@^1.1.0"
+type = "Repository"
+fixed = "git.sample"

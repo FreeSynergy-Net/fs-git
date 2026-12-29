@@ -1,0 +1,2 @@
+# The program declares no settings of its own: the host kinds, the sources and the trust of repositories are settings and records of the modules `git` and `repositories`. Nothing is kept twice.
+settings = []

@@ -1,0 +1,6 @@
+git-title = Versioning
+git-summary = Look at repositories, their branches and tags and their history
+git-empty-why = No repositories yet. The module that keeps them serves none so far, or none is registered.
+git-help = Pick a repository on the left; its branches, tags and history show on the right. This first step only shows; push, merge, tag and the ancestor question come when the module serves them.
+git-not-served = This part is not available yet
+git-never-sent = Nothing is sent to a host unless you start it yourself.
